@@ -4,3 +4,7 @@
 
 `conda list ipython`    // if Anaconda is installed
 
+### Launching Jupyter
+
+`jupyter -notebook`
+
