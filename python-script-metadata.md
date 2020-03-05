@@ -2,17 +2,11 @@
 
 `import os`
 
-`os.path.realpath(__file__)`
+`os.path.realpath(__file__)` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; _## returns script fullname_
 
-### Script name only
+`os.path.basename(__file__)` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; _## returns script name only_
 
-`os.path.basename(__file__)`
+`os.path.dirname(__file__)`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; _## returns relative directory path_
 
-### Script relative directory path
-
-`os.path.dirname(__file__)`
-
-### Script absolute path
-
-`os.path.abspath(__file__)`
+`os.path.abspath(__file__)`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; _## returns script absolute path_
 
