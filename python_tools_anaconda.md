@@ -6,13 +6,16 @@
 `conda update conda`
 
 ### Managing environments
-Listing environments
+Listing all environments
+
 `conda info --envs`
 
-Creating environment
+Creating an environment
+
 `conda create --name <environment_name> [packages_to_install] [python=3.6]`
 
-Activating environment
+Activating an environment
+
 `conda activate <environment_name>`  // for WinOs
 `conda source activate <environment_name>` // for Linux
 
