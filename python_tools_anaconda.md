@@ -20,4 +20,9 @@ Activating an environment
 
 `conda source activate <environment_name>` // for Linux
 
+Deactivating an enviroment / Going back to base environment
+
+`conda activate`    // for Win
+
+`conda source activate`    // for Linux
 
