@@ -8,7 +8,7 @@
 
 ### Script relative directory path
 
-´os.path.dirname(__file__)`
+`os.path.dirname(__file__)`
 
 ### Script absolute path
 
