@@ -34,7 +34,7 @@ Deactivating an enviroment / Going back to base environment
 
 Listing packages installed into current environment
 
-`conda list`
+`conda list [package]`
 
 Searching for a package into Anaconda repository
 
