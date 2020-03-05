@@ -1,4 +1,6 @@
-### Listing installed packages
+### Listing installed packages in requirement format
 
-`pip3 freeze <package>`
+`pip3 freeze -r requirements.txt`
+
+`pip3 freeze > requirements.txt`
 
