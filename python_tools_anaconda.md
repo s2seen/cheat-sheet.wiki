@@ -17,5 +17,7 @@ Creating an environment
 Activating an environment
 
 `conda activate <environment_name>`  // for WinOs
+
 `conda source activate <environment_name>` // for Linux
+
 
