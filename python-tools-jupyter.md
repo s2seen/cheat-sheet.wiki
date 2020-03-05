@@ -4,6 +4,10 @@
 
 `conda list ipython`    // if Anaconda is installed
 
+### Installing Jupyter
+
+`pip[3] install jupyter`
+
 ### Launching Jupyter
 
 `jupyter -notebook`
