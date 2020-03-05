@@ -2,7 +2,7 @@
 
 `os.path.realpath(__file__)`
 
-### Script name
+### Script name only
 
 `os.path.basename(__file__)`
 
