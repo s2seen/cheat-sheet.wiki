@@ -4,5 +4,5 @@ You will find generic information about everything!
 ## Topics
 ### Python
 ### Python tools
-- Anaconda
+- [Anaconda](https://github.com/s2seen/how-to/wiki/python_tools_anaconda)
 - Jupyter
