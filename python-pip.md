@@ -1,8 +1,17 @@
 ### Checking if pip is available
 
+
+### Checking version
+
+`pip3 --version`
+
 ### Updating pip
 
 `python3 -m pip install --upgrade pip`
+
+### Downgrading pip
+
+`pip3 install pip=X.X.X`
 
 ### Listing installed packages
 
