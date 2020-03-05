@@ -3,7 +3,7 @@ You will find generic information about everything!
 
 ## Topics
 ### Python
-- script metadata
+- [Getting name & path for a script](https://github.com/s2seen/cheat-sheet/wiki/python-script-metadata)
 ### Python tools
 - [pip](./python-pip)
 - [Anaconda](./python-tools-anaconda)
