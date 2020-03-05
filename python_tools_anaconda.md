@@ -26,3 +26,17 @@ Deactivating an enviroment / Going back to base environment
 
 `conda source activate`    // for Linux
 
+### Managing packages
+
+Listing packages installed into current environment
+
+`conda list`
+
+Searching for a package into Anacoda repository
+
+`conda search <package>`
+
+Installing a package into current environment
+
+`conda install <package>`
+
