@@ -1,4 +1,4 @@
-# Welcome to the how-to wiki!
+# Welcome to the cheat-sheet wiki!
 You will find generic information about everything!
 
 ## Topics
