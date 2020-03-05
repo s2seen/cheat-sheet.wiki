@@ -2,7 +2,7 @@
 `which conda`  // for Linux
 `conda --version` // for all OS
 
-### Updating conda
+### Updating Anaconda
 `conda update conda`
 
 ### Managing environments
