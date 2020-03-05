@@ -32,7 +32,7 @@ Listing packages installed into current environment
 
 `conda list`
 
-Searching for a package into Anacoda repository
+Searching for a package into Anaconda repository
 
 `conda search <package>`
 
