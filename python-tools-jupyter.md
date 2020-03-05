@@ -10,5 +10,5 @@
 
 ### Launching Jupyter
 
-`jupyter -notebook`
+`jupyter -notebook [-port=<available_port>]`
 
