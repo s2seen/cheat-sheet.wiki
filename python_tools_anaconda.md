@@ -2,7 +2,7 @@
 
 `which conda`  // for Linux
 
-`conda --version` // for all OS
+`conda --version` // general check for all OS
 
 ### Updating Anaconda
 
