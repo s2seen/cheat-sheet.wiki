@@ -1,5 +1,7 @@
 ### Script fullname
 
+`import os`
+
 `os.path.realpath(__file__)`
 
 ### Script name only
