@@ -1,4 +1,4 @@
-### Script fullname
+### Script fullname using package os
 
 `import os`
 
@@ -10,3 +10,11 @@
 
 `os.path.abspath(__file__)`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; _## returns script absolute path_
 
+
+### Using package inspect
+
+`import inspect`
+
+`print inspect.stack()[0][1]` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; _## returns the current frame in stack_
+
+`inspect.getfile(inspect.currentframe())` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; _## returns current filename_
