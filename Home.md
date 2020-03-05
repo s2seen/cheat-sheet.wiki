@@ -3,6 +3,7 @@ You will find generic information about everything!
 
 ## Topics
 ### Python
+- script metadata
 ### Python tools
 - [pip](./python-pip)
 - [Anaconda](./python-tools-anaconda)
