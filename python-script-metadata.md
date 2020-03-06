@@ -17,7 +17,7 @@
 
 `inspect.stack()[0][1]` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; _## returns the current frame in stack_
 
-`inspect.getfile(inspect.currentframe())` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; _## returns current 
+`inspect.getfile(inspect.currentframe())` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; _## returns current frame_
 
 `inspect.stack()[1][1]` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; _## returns the name of script that called the current frame_
 
